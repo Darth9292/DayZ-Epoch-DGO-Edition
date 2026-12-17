@@ -118,6 +118,7 @@ class DefaultEventhandlers {
 //Epoch Additions
 #include "Configs\RscDisplay\safegui.hpp"
 #include "Configs\RscDisplay\ZSCdefines.hpp"
+#include "Configs\RscDisplay\dgoBug.hpp"
 #include "Configs\RscDisplay\advancedTrading.hpp"
 #include "Configs\RscDisplay\plotManagement.hpp"
 #include "Configs\RscDisplay\deathboards.hpp"

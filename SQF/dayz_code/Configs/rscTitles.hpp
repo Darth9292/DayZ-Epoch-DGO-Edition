@@ -481,7 +481,20 @@ class RscDisplayMPInterrupt : RscStandardDisplay {
 			x = 0.1605;
 			y = 0.8617;
 			text = $STR_DISP_INT_CONTINUE;
-		};		
+		};
+
+		class DGO_ReportBug : RscButtonActionMenu {
+			idc = 43920;
+			text = "Report a bug";
+			x = 0.40;
+			y = 0.30;
+			w = 0.22;
+			h = 0.05;
+			action = "createDialog 'DGO_BugDialog';";
+			colorBackground[] = {0.1,0.1,0.1,0.9};
+			colorBackgroundActive[] = {0.3843,0.7019,0.8862,0.95};
+			colorFocused[] = {0.3843,0.7019,0.8862,0.95};
+		};
 	};
 };
 
