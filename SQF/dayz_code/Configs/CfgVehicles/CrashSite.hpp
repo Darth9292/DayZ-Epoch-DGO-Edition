@@ -39,9 +39,11 @@ class CrashSite_US : CrashSite
 {
 	scope = 2;
 	displayname = $STR_EPOCH_CRASHSITE3;
-	model = "\ca\air2\uh1y\uh1y_crashed.p3d";
-	hiddenSelections[] = {"zasleh"};
-	smoke[] = {-0.8,-2.3,2};
+	// Static wreck. The flyable UH-1Y crashed model is a vehicle, so the client warns about its turret and cargo at every login.
+	model = "\glt_bh_wreck\UH60_Crashed.p3d";
+	hiddenSelections[] = {"camo1","camo2","camo3","camo4"};
+	hiddenSelectionsTextures[] = {"\glt_bh_wreck\uh60_1_co.paa","\glt_bh_wreck\uh60_2_co.paa","\glt_bh_wreck\uh60_3_co.paa","\glt_bh_wreck\uh60_4_co.paa"};
+	smoke[] = {0,0,1.5};
 	lootParams[] = {{-1, -3.5, 0}, 0, 1.8, 3.5, 7};
 };
 

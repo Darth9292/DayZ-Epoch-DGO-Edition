@@ -31,6 +31,7 @@ class DGO_BugDialog {
 		};
 		class Happened: ZSC_RscEdit {
 			idc = 43922;
+			text = "";
 			x = 0.31 * safezoneW + safezoneX;
 			y = 0.32 * safezoneH + safezoneY;
 			w = 0.38 * safezoneW;
@@ -46,6 +47,7 @@ class DGO_BugDialog {
 		};
 		class Expected: ZSC_RscEdit {
 			idc = 43923;
+			text = "";
 			x = 0.31 * safezoneW + safezoneX;
 			y = 0.42 * safezoneH + safezoneY;
 			w = 0.38 * safezoneW;
