@@ -8,6 +8,8 @@ class AT5LauncherSingle: AT5Launcher
 };
 
 class M240_veh;
+class M240BC_veh;
+class M240BC_veh_2: M240BC_veh {};
 class pook_M60_side: M240_veh {
 	class manual;
 	class close;
