@@ -68,6 +68,16 @@ class SVD_DZ : SVD_PSO1_DZ
 		{
 			opticsID = 1;
 			discreteDistanceInitIndex = 2;
+			opticsZoomMin = 0.25;
+			opticsZoomMax = 1.1;
+			opticsZoomInit = 0.5;
+			distanceZoomMin = 100;
+			distanceZoomMax = 100;
+			opticsFlare = 0;
+			opticsDisablePeripherialVision = 0;
+			opticsPPEffects[] = {};
+			useModelOptics = 0;
+			memoryPointCamera = "eye";
 		};
 	};
 	

@@ -76,7 +76,7 @@ class MH60S_DZE : MH60S_DZ {
 			gun = "Gun_2";
 			animationSourceBody = "Turret_2";
 			animationSourceGun = "Gun_2";
-			weapons[] = {"M240BC_veh_2"};
+			weapons[] = {"M240BC_veh"};
 			animationSourceHatch = "";
 			selectionFireAnim = "zasleh_1";
 			proxyIndex = 2;
