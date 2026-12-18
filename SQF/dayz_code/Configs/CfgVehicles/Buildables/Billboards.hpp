@@ -1,7 +1,7 @@
 class Billboards_Base_DZ: Strategic
 {
 	scope = 0;
-	model = "\z\addons\dayz_epoch_v\props\billboards\h4_dz_billboard.p3d";
+	model = "\z\addons\dayz_epoch_v\props\billboards\h4_dz_billboard_ammo.p3d";
 	icon = "\Ca\buildings\Icons\i_camosmall_CA.paa";
 	displayName = "";
 	animated = false;

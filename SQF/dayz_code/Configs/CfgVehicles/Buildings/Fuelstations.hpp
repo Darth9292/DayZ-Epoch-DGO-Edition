@@ -26,30 +26,3 @@ class Land_FuelStation_Feed_PMC : Strategic {
   transportFuel = 0;
   nameSound = "fuelstation";
 };
-
-// lingor
-class Land_ibr_FuelStation_Feed : Strategic {
-	model = "\ibr\lingor_fuel\ibr_FuelStation_Feed.p3d";
-	transportFuel = 0;
-	nameSound = "fuelstation";
-};
-// lingor
-class Land_fuelstation_army : Strategic {
-	model = "\ibr\ibr_plants\fuelstation_army";
-	transportFuel = 0;
-	nameSound = "fuelstation";
-};
-// lingor
-class Land_fuelstation : Strategic {
-	model = "\ibr\ibr_plants\fuelstation";
-	transportFuel = 0;
-	nameSound = "fuelstation";
-};
-
-// Panthera
-class Land_benzina_schnell: Strategic
-{
-	model = "\ibr\ibr_plants\benzina_schnell";
-	transportFuel = 0;
-	nameSound = "fuelstation";
-};
