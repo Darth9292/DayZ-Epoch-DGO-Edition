@@ -1,10 +1,16 @@
 # DayZ Epoch DGO Edition
 
-DayZ Epoch DGO Edition 1.0.7.2 is a preservation and bugfix release of DayZ Epoch 1.0.7.1. The original mod was left unfinished around the time DayZ Standalone arrived. This edition keeps that original Epoch and repairs the parts that no longer load cleanly on a current Arma 2 Operation Arrowhead install.
+DayZ Epoch DGO Edition 1.0.7.2 is a preservation and bugfix release of DayZ Epoch 1.0.7.1. DayZ Epoch is the Arma 2 survival mod created by [VB]AWOL and the Epoch team, built on the DayZ Mod community edition. The original developers shipped a finished game. Official releases continued for years after DayZ Standalone appeared, through 1.0.6, 1.0.7, and the last official release, 1.0.7.1. Over time, later Windows, Steam, BattlEye, and Arma 2 installs left parts of that finished pack unable to load cleanly. This edition keeps the original Epoch and repairs those broken parts.
 
 Gameplay, traders, loot, missions, hive, BattlEye, and the stock Epoch settings stay as 1.0.7.1 shipped them. Additions and major changes beyond settings belong in a separate private fork.
 
 The live signed packs are on branch `Release_1.0.7.2`. The client patcher and WindowsGSM DGO Edition download those files from that branch. The official Epoch 1.0.7.1 client and server archives are still the base install. This edition then replaces `dayz_code.pbo`, `dayz_server.pbo`, and `mod.cpp`.
+
+## History
+
+DayZ Epoch began in 2012 as an open-source Arma 2 mod. [VB]AWOL was the lead developer. Axle, Sequisha, and [VB]GREEN were the other initial developers named in the original notes. Later EpochModTeam members, including AirwavesMan, carried the official releases forward. 1.0.7 was released in April 2021. 1.0.7.1 was announced on 7 July 2022, and the official client and server files were updated on 25 May 2023. That is the finished Epoch this edition preserves.
+
+The original developers, collaborators, contributors, and included addon authors are named in the DayZ Epoch notes at the bottom of this file. This fork does not replace that credit.
 
 ## What this edition keeps
 
