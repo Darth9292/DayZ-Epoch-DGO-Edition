@@ -1,3 +1,58 @@
+# DayZ Epoch DGO Edition
+
+DayZ Epoch DGO Edition 1.0.7.2 is a preservation and bugfix release of DayZ Epoch 1.0.7.1. The original mod was left unfinished around the time DayZ Standalone arrived. This edition keeps that original Epoch and repairs the parts that no longer load cleanly on a current Arma 2 Operation Arrowhead install.
+
+Gameplay, traders, loot, missions, hive, BattlEye, and the stock Epoch settings stay as 1.0.7.1 shipped them. Additions and major changes beyond settings belong in a separate private fork.
+
+The live signed packs are on branch `Release_1.0.7.2`. The client patcher and WindowsGSM DGO Edition download those files from that branch. The official Epoch 1.0.7.1 client and server archives are still the base install. This edition then replaces `dayz_code.pbo`, `dayz_server.pbo`, and `mod.cpp`.
+
+## What this edition keeps
+
+The client still loads `@DayZ_Epoch`. The server still loads `@DayZ_Epoch` and `@DayZ_Epoch_Server`. Missions under `Server Files\MPMissions` are the original Epoch maps. Trader prices, loot tables, and `configVariables.sqf` stay in the original pack until an operator copies them out for editing.
+
+AK107, the AKS-74U suppressed Kobra, and the M4A3 camo weapons keep the original Epoch parents. Those parents come from CorePatch. Epoch needs `Expansion\Addons\corepatch.pbo` loaded so those weapons keep the original model, scope, and magazine data.
+
+## What this edition repairs
+
+The signed client pack replaces `dayz_code.pbo`. The signed server pack replaces `dayz_server.pbo`. Both are signed with `DayZEpochDGO`. The official `DayZEpoch1071` key stays in `Keys` as well.
+
+* The packed server addon includes `server_toggle_debug.hpp`, so a player can finish logging in.
+* Care-package ATVs that had no model in the installed game were removed from the vehicle classes, trader lists, spawn list, and stringtable.
+* Lingor and Panthera fuel stations and the Lingor hangar that pointed at missing `\ibr\` models were removed from `dayz_code`. The fuel arrays no longer name those classes.
+* The bronze bar and the trader billboard base now use model files that are packed with Epoch.
+* Several vehicle and weapon classes that pointed at CorePatch model paths now use the matching Operation Arrowhead files that ship with the game: Octavia, Mi-171, Tatra PKT, woodland Jackal, desert SVD, BTR-60 Gue textures, BTR-60 commander optics, and the PKT magazine models.
+* The American crash site uses the static UH-60 wreck already packed with Epoch.
+* The empty Black Hawk door gun class is defined, and the MH-60S uses the installed M240 vehicle gun.
+* The RHIB Mk 19 turret has a default range index.
+* The SVD iron-sight view has the missing optic fields.
+* The pause menu has **Report a bug**. Send runs `DGO_SubmitBug` from `dayz_code` and writes a `DGO_BUG` line to the server log.
+
+## CorePatch
+
+Original Epoch weapons such as `AK107_DZ` inherit CorePatch classes. When CorePatch is loaded, those original parents are present. DayZ Mod kicks a client that still has CorePatch, so a DayZ Mod launch moves `corepatch.pbo` into `dayzmod-patcher-backup`. Play Epoch, DGO Epoch, and the DayZ Epoch shortcut put CorePatch back before Epoch starts. Play Epoch stops if `Expansion\Addons\corepatch.pbo` is still missing.
+
+## How to run it
+
+A dedicated server is installed and started from [WindowsGSM DGO Edition](https://github.com/Darth9292/WindowsGSM-DGO-Edition). That program downloads the official Epoch 1.0.7.1 server and client packs, then replaces `dayz_code.pbo`, `dayz_server.pbo`, and `mod.cpp` with the files from this repository.
+
+A player client is installed from [DayZ Mod Classic Patcher](https://github.com/Darth9292/DayZMod-Classic-Patcher). **DGO Epoch** installs the official Epoch 1.0.7.1 client, then replaces `dayz_code.pbo` and `mod.cpp` with the 1.0.7.2 files from this repository. **Play Epoch** joins with that pack.
+
+The packed files live in `PACKEDMOD`:
+
+* `@DayZ_Epoch\addons\dayz_code.pbo` and `dayz_code.pbo.DayZEpochDGO.bisign`
+* `@DayZ_Epoch\mod.cpp`
+* `@DayZ_Epoch_Server\addons\dayz_server.pbo` and `dayz_server.pbo.DayZEpochDGO.bisign`
+* `Keys\DayZEpochDGO.bikey`
+* `Keys\DayZEpoch1071.bikey`
+
+## Bug reports
+
+A player can open the pause menu, choose **Report a bug**, and send what happened. The server writes that report to its log. GitHub issues on this repository are the place for those reports. A later client session still has to confirm that the earlier login drop stays gone.
+
+The original DayZ Epoch notes follow.
+
+---
+
 **DayZ Epoch**
 ================
 

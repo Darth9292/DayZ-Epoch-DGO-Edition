@@ -1,0 +1,10 @@
+DGO Edition 1.0.7.2
+--------------------
+Preservation and bugfix release of DayZ Epoch 1.0.7.1.
+Client and server version string is DayZ Epoch 1.0.7.2.
+Report a bug Send now runs DGO_SubmitBug from dayz_code.
+AK107, AKS-74U suppressed Kobra, and M4A3 camo classes keep the original Epoch parents from CorePatch.
+Fuel arrays no longer name Lingor fuel-station classes that this pack removed.
+Missing model paths, care-package ATVs with no model, and the packed server login include are repaired as listed in the README.
+
+Upstream DayZ Epoch 1.0.7.1 notes remain in CHANGE LOG 1.0.7.1.txt.
