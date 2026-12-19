@@ -158,7 +158,7 @@ class BAF_Jackal2_L2A1_D_DZE4: BAF_Jackal2_L2A1_D_DZE3
 
 class BAF_Jackal2_L2A1_W_DZ : BAF_Jackal2_L2A1_D_DZ
 {
-	model = "\ca\wheeled_w_baf\jackal_l2a1_w_baf.p3d";
+	model = "\CorePatch\CorePatch_Vehicles\models\Jackal_L2A1_W_BAF";
 	displayname = "$STR_VEH_NAME_JACKAL_L2A1_WOODLAND";
 	class Turrets;
 	class MainTurret;
@@ -432,7 +432,7 @@ class BAF_Jackal2_GMG_D_DZE4: BAF_Jackal2_GMG_D_DZE3
 
 class BAF_Jackal2_GMG_W_DZ : BAF_Jackal2_GMG_D_DZ
 {
-	model = "\ca\wheeled_w_baf\jackal_gmg_w_baf.p3d";
+	model = "\CorePatch\CorePatch_Vehicles\models\Jackal_GMG_W_BAF";
 	displayname = "$STR_VEH_NAME_JACKAL_MK19_WOODLAND";
 	class Turrets;
 	class MainTurret;

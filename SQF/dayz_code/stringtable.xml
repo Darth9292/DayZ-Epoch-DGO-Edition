@@ -13298,6 +13298,46 @@
 			<German>Quad (Grün)</German>
 			<Russian>Квадроцикл (Зелёный)</Russian>
 		</Key>
+		<Key ID="STR_VEH_NAME_ATV_WHITE">
+			<English>ATV (White)</English>
+			<German>Quad (Weiß)</German>
+			<Russian>Квадроцикл (Белый)</Russian>
+		</Key>
+		<Key ID="STR_VEH_NAME_ATV_GREY">
+			<English>ATV (Grey)</English>
+			<German>Quad (Grau)</German>
+			<Russian>Квадроцикл (Серый)</Russian>
+		</Key>
+		<Key ID="STR_VEH_NAME_ATV_RED">
+			<English>ATV (Red)</English>
+			<German>Quad (Rot)</German>
+			<Russian>Квадроцикл (Красный)</Russian>
+		</Key>
+		<Key ID="STR_VEH_NAME_ATV_LIGHTGREEN">
+			<English>ATV (Light Green)</English>
+			<German>Quad (Hellgrün)</German>
+			<Russian>Квадроцикл (Светло-зелёный)</Russian>
+		</Key>
+		<Key ID="STR_VEH_NAME_ATV_BLUE">
+			<English>ATV (Blue)</English>
+			<German>Quad (Blau)</German>
+			<Russian>Квадроцикл (Синий)</Russian>
+		</Key>
+		<Key ID="STR_VEH_NAME_ATV_YELLOW">
+			<English>ATV (Yellow)</English>
+			<German>Quad (Gelb)</German>
+			<Russian>Квадроцикл (Жёлтый)</Russian>
+		</Key>
+		<Key ID="STR_VEH_NAME_ATV_PURPLE">
+			<English>ATV (Purple)</English>
+			<German>Quad (Lila)</German>
+			<Russian>Квадроцикл (Фиолетовый)</Russian>
+		</Key>
+		<Key ID="STR_VEH_NAME_ATV_BLACK">
+			<English>ATV (Black)</English>
+			<German>Quad (Schwarz)</German>
+			<Russian>Квадроцикл (Чёрный)</Russian>
+		</Key>
 		<Key ID="STR_VEH_NAME_BIKE_OLD">
 			<Chinese>Old Bike</Chinese>
 			<French>Vieille moto</French>

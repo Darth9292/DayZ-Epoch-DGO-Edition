@@ -114,7 +114,7 @@ class SVD_Gh_DZ : SVD_DZ
 
 class SVD_PSO1_Gh_DES_DZ : SVD_PSO1_Gh_DZ
 {
-	model = "\ca\weapons_e\SVD\SVD_desert.p3d";
+	model = "\CorePatch\CorePatch_CCP_63107\models\SVD_des_EP1";
 	picture = "\CA\weapons_E\Data\icons\svd_desert_CA.paa";
 	displayName = $STR_DZ_WPN_SVD_PSO1_DES_NAME;
 	

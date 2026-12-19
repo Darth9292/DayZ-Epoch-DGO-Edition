@@ -112,7 +112,7 @@ class BTR60_TK_EP1_DZ: BTR60_TK_EP1 {
 			gunnerInAction = "BTR60_Commander_EP1";
 			discreteDistance[] = {};
 			discreteDistanceInitIndex = 0;
-			gunnerOpticsModel = "\ca\weapons\optika_empty";
+			gunnerOpticsModel = "\CorePatch\CorePatch_Vehicles\models\optika_T72_commander";
 			turretInfoType = "RscWeaponEmpty";
 			gunnerOutOpticsModel = "";
 			gunnerOutOpticsColor[] = {0,0,0,1};
@@ -218,7 +218,7 @@ class BTR60_TK_EP1_DZE: BTR60_TK_EP1_DZ {
 			gunnerInAction = "BTR60_Commander_EP1";
 			discreteDistance[] = {};
 			discreteDistanceInitIndex = 0;
-			gunnerOpticsModel = "\ca\weapons\optika_empty";
+			gunnerOpticsModel = "\CorePatch\CorePatch_Vehicles\models\optika_T72_commander";
 			turretInfoType = "RscWeaponEmpty";
 			gunnerOutOpticsModel = "";
 			gunnerOutOpticsColor[] = {0,0,0,1};
@@ -280,12 +280,12 @@ class BTR60_TK_EP1_DZE4: BTR60_TK_EP1_DZE3 {
 
 class BTR60_Gue_DZ: BTR60_TK_EP1_DZ {
 	displayName = $STR_VEH_NAME_BTR60_GREEN;
-	hiddenSelectionsTextures[] = {"\ca\wheeled_e\btr60\data\btr60_body_co.paa","\ca\wheeled_e\btr60\data\btr60_details_co.paa"};	
+	hiddenSelectionsTextures[] = {"\CorePatch\CorePatch_Vehicles\textures\btr60_body_gue_co.paa","\CorePatch\CorePatch_Vehicles\textures\btr60_details_gue_co.paa"};	
 };
 
 class BTR60_Gue_DZE: BTR60_TK_EP1_DZE {
 	displayName = "$STR_VEH_NAME_BTR60_GREEN";
-	hiddenSelectionsTextures[] = {"\ca\wheeled_e\btr60\data\btr60_body_co.paa","\ca\wheeled_e\btr60\data\btr60_details_co.paa"};	
+	hiddenSelectionsTextures[] = {"\CorePatch\CorePatch_Vehicles\textures\btr60_body_gue_co.paa","\CorePatch\CorePatch_Vehicles\textures\btr60_details_gue_co.paa"};	
 
 	class Upgrades {
 		ItemTankORP[] = {"BTR60_Gue_DZE1",{"ItemToolbox","ItemCrowbar"},{},{{"ItemTankORP",1},{"PartEngine",6},{"PartGeneric",2},{"ItemScrews",2}}};

@@ -1,0 +1,9 @@
+DGO Edition 1.0.7.3
+--------------------
+Preservation update of DayZ Epoch DGO Edition 1.0.7.2.
+Client and server version string is DayZ Epoch 1.0.7.3.
+CorePatch ATV classes, trader list, spawn list, and stringtable names stay as 1.0.7.1 shipped them.
+Octavia, Mi-171, Tatra PKT, woodland Jackal, desert SVD, BTR-60 Gue textures, BTR-60 commander optics, and the PKT magazine models keep the original CorePatch paths.
+Fuel arrays keep the original extra-map fuel-station class names.
+
+The 1.0.7.2 notes remain in CHANGE LOG 1.0.7.2.txt.

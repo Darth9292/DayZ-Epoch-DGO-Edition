@@ -2,7 +2,7 @@ class Octavia_ACR_DZE: Car {
 	scope = 2;
 	side = 1;
 	faction = "USMC";	
-	model = "\Ca\Wheeled_ACR\Octavia\octavia_acr.p3d";
+	model = "\Corepatch\CorePatch_Vehicles\models\Octavia_ACR";
 	displayName = "$STR_VEH_NAME_OCTAVIA_WHITE";	
 	icon = "\Ca\Wheeled_ACR\Data\UI\Icon_Octavia_CA.paa";
 	picture = "\Ca\Wheeled_ACR\Data\UI\Picture_Octavia_CA.paa";

@@ -78,6 +78,7 @@ class 200Rnd_762x54_PKT: 1500Rnd_762x54_PKT
 	descriptionShort = $STR_DZ_MAG_200RND_PKT_DESC;
 	count = 200;
 	picture = "\CA\weapons\data\equip\m_pk_ca.paa";
+	model = "\CorePatch\CorePatch_Magazines\models\mag_pk";
 };
 class 250Rnd_762x54_PKT_T90: 1500Rnd_762x54_PKT
 {
@@ -85,6 +86,7 @@ class 250Rnd_762x54_PKT_T90: 1500Rnd_762x54_PKT
 	descriptionShort = $STR_DZ_MAG_250RND_PKT_DESC;	
 	count = 250;
 	picture = "\CA\weapons\data\equip\m_pk_ca.paa";
+	model = "\CorePatch\CorePatch_Magazines\models\mag_pk";
 };
 class 200Rnd_762x54_GPMG: 200Rnd_762x54_PKT
 {

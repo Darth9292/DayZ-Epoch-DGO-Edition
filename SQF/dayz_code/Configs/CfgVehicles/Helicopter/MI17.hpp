@@ -350,7 +350,7 @@ class Mi171Sh_CZ_EP1_DZ: Mi17_base {
 	fuelCapacity = 1870;
 	hiddenSelections[] = {"Camo1","Camo2","Camo3","Camo4"};
 	hiddenSelectionsTextures[] = {"\CA\air_E\data\mi17_body_ACR_CO.paa", "\CA\air_E\data\mi17_det_ACR_CO.paa", "\ca\air_E\Data\mi17_decals2_ACR_CA.paa", "\ca\air\data\mi8_decals_ca.paa"};
-	model = "\ca\air_e\Mi17\Mi_171.p3d";
+	model = "\CorePatch\CorePatch_Mi8\models\Mi_171";
 	picture = "\ca\air\data\ico\mi17_HIP_CA.paa";
 	Icon = "\ca\air\data\map_ico\icomap_mi17_CA.paa";
 	mapSize = 25;

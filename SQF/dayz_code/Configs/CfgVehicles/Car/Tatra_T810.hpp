@@ -345,7 +345,7 @@ class T810A_PKT_ACR_DZ: T810_DZE_Base_ACR
 {
 	scope = 2;
 	displayname = "$STR_VEH_NAME_TATRA_PKT_WOODLAND";
-	model = "\Ca\Wheeled_ACR\T810\t810_vp2_acr.p3d";
+	model = "\CorePatch\CorePatch_Vehicles\models\T810_vp2_ACR";
 	picture = "\Ca\Wheeled_ACR\Data\UI\Picture_T810_MG_CA.paa";
 	class AnimationSources: AnimationSources
 	{
