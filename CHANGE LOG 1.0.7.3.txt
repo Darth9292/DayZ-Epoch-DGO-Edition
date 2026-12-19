@@ -6,5 +6,7 @@ CorePatch ATV classes, trader list, spawn list, and stringtable names stay as 1.
 Octavia, Mi-171, Tatra PKT, woodland Jackal, desert SVD, BTR-60 Gue textures, BTR-60 commander optics, and the PKT magazine models keep the original CorePatch paths.
 Fuel arrays keep the original extra-map fuel-station class names.
 Food and water drain at half the original Epoch rate.
+That change counters the faster drain on a modern PC, where higher server framerates and greatly reduced wait time for calculations made food and water seem to drain too fast.
+Players can run without having to eat and drink something every couple hundred yards.
 
 The 1.0.7.2 notes remain in CHANGE LOG 1.0.7.2.txt.

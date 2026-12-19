@@ -36,7 +36,7 @@ The signed client pack replaces `dayz_code.pbo`. The signed server pack replaces
 * The RHIB Mk 19 turret has a default range index.
 * The SVD iron-sight view has the missing optic fields.
 * The pause menu has **Report a bug**. Send runs `DGO_SubmitBug` from `dayz_code` and writes a `DGO_BUG` line to the server log.
-* Food and water drain at half the original Epoch rate, so the food and water icons last about twice as long.
+* Food and water drain at half the original Epoch rate, so the food and water icons last about twice as long. That change counters the faster drain on a modern PC, where higher server framerates and greatly reduced wait time for calculations made food and water seem to drain too fast. Players can run without having to eat and drink something every couple hundred yards.
 
 ## CorePatch
 
