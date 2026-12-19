@@ -44,7 +44,7 @@ Original Epoch weapons such as `AK107_DZ` inherit CorePatch classes. Original Ep
 
 ## How to run it
 
-A dedicated server is installed and started from [WindowsGSM DGO Edition](https://github.com/Darth9292/WindowsGSM-DGO-Edition). That program downloads the official Epoch 1.0.7.1 server and client packs, then replaces `dayz_code.pbo`, `dayz_server.pbo`, and `mod.cpp` with the files from this repository.
+A dedicated server is installed and started from [WindowsGSM DGO Edition](https://github.com/Darth9292/WindowsGSM-DGO-Edition). That program downloads the official Epoch 1.0.7.1 server and client packs, then replaces `dayz_code.pbo`, `dayz_server.pbo`, and `mod.cpp` with the files from this repository. Cursor, OpenAI Codex, or another MCP client can manage that WindowsGSM install. AI agents should read `AI-MCP.md` in the WindowsGSM DGO Edition repository, or call `read_guide`.
 
 A player client is installed from [DayZ Mod Classic Patcher](https://github.com/Darth9292/DayZMod-Classic-Patcher). **DGO Epoch** installs the official Epoch 1.0.7.1 client, then replaces `dayz_code.pbo` and `mod.cpp` with the 1.0.7.3 files from this repository. **Play Epoch** joins with that pack.
 
