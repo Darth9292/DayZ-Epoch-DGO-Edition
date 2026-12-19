@@ -91,7 +91,7 @@ while {1 == 1} do {
 	if (diag_ticktime - dayz_panicCooldown < 120) then {
 		_hunger = _hunger * 2;
 	};
-	dayz_hunger = dayz_hunger + (_hunger / 70); //60 Updated to 80
+	dayz_hunger = dayz_hunger + ((_hunger / 70) * 0.5); // stock Epoch drain halved
 	dayz_hunger = (dayz_hunger min SleepFood) max 0;
 
 //Thirst
@@ -99,7 +99,7 @@ while {1 == 1} do {
 	if (_refObj == player) then {
 		_thirst = (_speed + 4) * 3;
 	};
-	dayz_thirst = dayz_thirst + (_thirst / 60) * (dayz_temperatur / dayz_temperaturnormal);	//TeeChange Temperatur effects added Max Effects: -25% and + 16.6% waterloss
+	dayz_thirst = dayz_thirst + (((_thirst / 60) * (dayz_temperatur / dayz_temperaturnormal)) * 0.5);	// stock Epoch drain halved; TeeChange temperature still scales water loss
 	dayz_thirst = (dayz_thirst min SleepWater) max 0;
 
 	//diag_log format ["playerSpawn2 %1/%2",dayz_hunger,dayz_thirst];
